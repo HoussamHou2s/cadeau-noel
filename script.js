@@ -82,7 +82,7 @@ openButton.addEventListener("click", function () {
 giftButton.addEventListener("click", function () {
 
     window.location.href =
-        "https://www.westernunion.com/fr/fr/home.html";
+        "https://www.leetchi.com/fr/c/cadeau-3699794856?u=7cc6d493-688b-4229-9aee-01a2b91f2cce&utm_source=copylink&utm_medium=social_sharing";
 
 });
 
