@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un petit message pour toi 🎁</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- PAGE 1 : MESSAGE MYSTERIEUX -->
+        <section id="page-accueil" class="page active">
+
+            <div class="emoji">🎄</div>
+
+            <p class="small-title">PETIT MESSAGE SPÉCIAL</p>
+
+            <h1>Hé, toi ! 👀</h1>
+
+            <p class="description">
+                J'ai quelque chose à te dire...
+                <br>
+                Promis, ça ne prendra que quelques secondes.
+            </p>
+
+            <button id="open-message">
+                Découvrir mon message 🎁
+            </button>
+
+            <p class="footer">Un message tout à fait innocent. 🤫</p>
+
+        </section>
+
+
+        <!-- PAGE 2 : LA REVELATION -->
+        <section id="page-message" class="page">
+
+            <div class="emoji">🎁</div>
+
+            <p class="small-title">COMMUNIQUÉ TRÈS IMPORTANT</p>
+
+            <h1>Joyeux Noël ! 🎅</h1>
+
+            <h2 id="personalized-title">
+                Bon... parlons de mon cadeau. 😂
+            </h2>
+
+            <p class="description">
+                Comme tu le sais, nous sommes en période de Noël.
+                Et qui dit Noël, dit cadeaux !
+            </p>
+
+            <p class="description">
+                Alors je me suis dit que ce serait dommage
+                de passer cette belle période sans recevoir
+                un petit quelque chose de ta part. 🥹
+            </p>
+
+            <div class="gift-message">
+                <p>
+                    Je ne demande pas grand-chose...
+                </p>
+
+                <h2>Un petit geste financier ferait mon bonheur. 💸</h2>
+
+                <p>
+                    Même le Père Noël peut participer,
+                    alors pourquoi pas toi ?
+                </p>
+            </div>
+
+            <p class="description">
+                Aucun montant imposé, aucune pression.
+                C'est l'intention qui compte...
+                mais une grosse intention serait appréciée. 😂❤️
+            </p>
+
+            <!-- BOUTON PRINCIPAL : WESTERN UNION -->
+            <button id="gift-button">
+                Je vais faire un effort 😂
+            </button>
+
+            <!-- PETIT LIEN DISCRET : COORDONNEES -->
+            <button id="coordinates-button" class="coordinates-link">
+                Voir mes coordonnées
+            </button>
+
+            <p class="footer">
+                Merci pour ta générosité (qui reste à prouver). ❤️
+            </p>
+
+            <button class="back-button" id="back-button">
+                ← Retour
+            </button>
+
+        </section>
+
+
+        
+<!-- PAGE 3 : COORDONNEES BANCAIRES -->
+<section id="page-coordinates" class="page">
+
+    <div class="emoji">🏦</div>
+
+    <p class="small-title">POUR LES PERSONNES GÉNÉREUSES</p>
+
+    <h1>Mes coordonnées</h1>
+
+    <p class="description">
+        Voici les informations nécessaires pour
+        faire ton petit geste. 😂❤️
+    </p>
+
+    <!-- PHOTO DES COORDONNEES -->
+    <img
+        src="coordonnees.jpeg"
+        alt="Mes coordonnées"
+        class="coordinates-image"
+    >
+
+    <!-- INFORMATIONS BANCAIRES -->
+    <div class="bank-details">
+
+        <p class="bank-label">TITULAIRE DU COMPTE</p>
+        <p class="bank-value">
+            Mr HOUSSAMOUDINE AHMED SAID
+        </p>
+
+        <p class="bank-label">BANQUE</p>
+        <p class="bank-value">
+            Banque Populaire – AL ASWAK
+        </p>
+
+        <div class="bank-separator"></div>
+
+        <!-- IBAN -->
+        <p class="bank-label">IBAN INTERNATIONAL</p>
+
+        <p class="bank-number">
+            MA64 1813 3021 1119 1259 0400 0328
+        </p>
+
+        <button
+            class="copy-button"
+            id="copy-iban"
+            data-copy="iban"
+        >
+            📋 Copier mon IBAN
+        </button>
+
+        <!-- RIB -->
+        <p class="bank-label">RIB NATIONAL</p>
+
+        <p class="bank-number">
+            181 330 2111191259040003 28
+        </p>
+
+        <button
+            class="copy-button"
+            id="copy-rib"
+            data-copy="rib"
+        >
+            📋 Copier mon RIB
+        </button>
+
+        <!-- SWIFT -->
+        <p class="bank-label">CODE SWIFT / BIC</p>
+
+        <p class="bank-number">
+            BCPOMAMC
+        </p>
+
+        <button
+            class="copy-button"
+            id="copy-swift"
+            data-copy="swift"
+        >
+            📋 Copier le code SWIFT
+        </button>
+
+        <p id="copy-status" class="copy-status"></p>
+
+    </div>
+
+    <button id="close-coordinates">
+        ← Retour au message
+    </button>
+
+</section>
+
+
+
+        <!-- PAGE 4 : CONFIRMATION -->
+        <section id="page-finale" class="page">
+
+            <div class="emoji">🥳</div>
+
+            <h1>Voilà, c'est tout !</h1>
+
+            <p class="description">
+                Tu viens officiellement de recevoir
+                une mission de la plus haute importance.
+            </p>
+
+            <h2>Ne me déçois pas ! 😂</h2>
+
+            <p class="description">
+                Merci d'avoir pris le temps de lire
+                mon petit message. ❤️
+            </p>
+
+            <button id="restart-button">
+                Revoir le message
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
